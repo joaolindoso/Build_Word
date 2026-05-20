@@ -1,0 +1,23 @@
+.drop-zone {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 2px dashed #d0d0ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f3ff;
+  font-weight: 600;
+  font-size: 1.3rem;
+  transition: 0.2s;
+}
+
+.drop-zone.active {
+  background: #eef1ff;
+  border-color: #4a6cf7;
+}
+
+.drop-zone.filled {
+  border-style: solid;
+  background: #ffffff;
+}

@@ -1,0 +1,45 @@
+.build-screen {
+  min-height: 100vh;
+  background: #f7f9ff;
+  padding: 40px 16px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.hint {
+  margin-top: 4px;
+  opacity: 0.8;
+}
+
+.progress {
+  margin-top: 8px;
+  margin-bottom: 24px;
+  opacity: 0.8;
+}
+
+.slots-row,
+.letters-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.slots-row.correct {
+  animation: pulse 0.4s ease-in-out;
+  background: #b6f7c1;
+  padding: 8px;
+  border-radius: 12px;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
