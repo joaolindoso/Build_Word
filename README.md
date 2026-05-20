@@ -2,6 +2,7 @@
 
 Um mini‑jogo educativo em React onde o jogador deve arrastar letras embaralhadas para formar a palavra correta.  
 Parte da coleção _Educational Games_ criada pela **TodayHost Studios**.
+(nome fictício)
 
 ---
 
@@ -12,6 +13,7 @@ Parte da coleção _Educational Games_ criada pela **TodayHost Studios**.
 - HTML5 Drag & Drop
 - CSS
 - JavaScript moderno
+- Assistido por IA (MS-COPILOT PRO)
 
 ---
 
@@ -94,7 +96,4 @@ npm run build
 
 ## 👨‍💻 Autor
 
-**TodayHost Studios**  
-Criando experiências que ensinam.
-
-(nome ficticio)
+**João Lindoso**
